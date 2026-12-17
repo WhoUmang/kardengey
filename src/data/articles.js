@@ -9325,6 +9325,376 @@ const articles = [
     }
   ]
 }
+,
+{
+  "category": "PERFORMANCE MARKETING / STRATEGY",
+  "filter": "MARKETING",
+  "title": "How to Write a Digital Marketing Campaign Brief for an Indian Business",
+  "slug": "digital-marketing-campaign-brief-india",
+  "description": "Use this practical campaign brief template to define your audience, offer, budget, channels, landing page, tracking and approvals before launching digital marketing in India.",
+  "date": "17 DEC 2026",
+  "publishedAt": "2026-12-17",
+  "read": "11 MIN READ",
+  "author": "Kardengey",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A campaign can have polished creatives, a carefully built audience and a well-funded ad account—and still start with the wrong assumptions. The offer may be unclear, the target customer too broad, the landing page unfinished or the sales team unsure what to do with incoming enquiries. These problems often begin before the first ad is published: the business and its marketing team have not agreed on the brief."
+    },
+    {
+      "type": "paragraph",
+      "text": "A digital marketing campaign brief is a short working document that explains what the business needs the campaign to achieve, whom it should reach, what it will say, where people will go next, how success will be measured and who must approve the work. This guide gives Indian business owners a practical template they can use with an in-house team or an external agency."
+    },
+    {
+      "type": "heading",
+      "text": "The short answer: agree on the business outcome before choosing channels"
+    },
+    {
+      "type": "paragraph",
+      "text": "Start with one primary business outcome and a clear definition of what counts as success. A campaign for a Delhi-based interior design firm may aim to generate qualified consultation requests in selected service areas. A manufacturer may want RFQs from companies that meet a minimum order requirement. A D2C brand may want completed purchases of a specific product range. These are different jobs and should not be briefed as simply 'get more leads' or 'increase sales'."
+    },
+    {
+      "type": "quote",
+      "text": "A useful brief does not begin with 'run Instagram ads'. It begins with the customer, the business problem and the action that would make the campaign worthwhile."
+    },
+    {
+      "type": "heading",
+      "text": "1. Write the business context in plain language"
+    },
+    {
+      "type": "paragraph",
+      "text": "Give the person doing the work enough context to understand the business without sending them through a folder of disconnected presentations. Explain what you sell, who buys it, where you can serve or deliver, how customers usually make a decision and what has changed to make this campaign necessary now."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Business and offer: describe the product or service, its main use and the exact version or package being promoted.",
+        "Commercial context: state the price range or quotation process, typical order size if known, capacity, stock or appointment availability, and any important margin or sales constraints the team is allowed to use.",
+        "Geography: list the cities, states, PIN-code clusters or delivery areas that are genuinely serviceable. Separate priority markets from places that are not currently supported.",
+        "Buying journey: explain whether customers buy online, call, visit a store, request a quotation, speak with a salesperson or need multiple approvals.",
+        "Reason for the campaign: identify the launch, seasonal demand, new market, slow-moving product, service expansion or other business need."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Avoid broad statements such as 'we serve all of India' if delivery, installation, sales coverage or support is limited. The campaign should not promise availability that operations cannot fulfil."
+    },
+    {
+      "type": "heading",
+      "text": "2. Define one primary objective and the conversion"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose the outcome first, then decide which channel and campaign type can support it. Google Ads describes campaign objectives such as sales, leads and website traffic, while Meta asks advertisers to choose an objective that matches the result they want. The platforms use the objective to guide campaign setup and delivery; it does not replace the business's own definition of a valuable result."
+    },
+    {
+      "type": "paragraph",
+      "text": "Read the current platform guidance before account setup: Google Ads' overview of campaign objectives and Meta's explanation of ad objectives. These are product instructions, not a guarantee that selecting an objective will produce a particular business result."
+    },
+    {
+      "type": "link",
+      "text": "Google Ads: About campaign objectives",
+      "href": "https://support.google.com/google-ads/answer/7450050"
+    },
+    {
+      "type": "link",
+      "text": "Meta for Business: Ad objectives",
+      "href": "https://www.facebook.com/business/ads/ad-objectives"
+    },
+    {
+      "type": "paragraph",
+      "text": "Translate the objective into a conversion definition. For example, a lead-generation campaign might count a submitted enquiry form as an initial conversion, but the business may define a qualified lead as a person in the target area who needs the service, has a suitable requirement and can be contacted. Record both stages; do not quietly rename every form submission a qualified lead."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Primary objective: the single most important business outcome for this campaign.",
+        "Primary conversion: the observable action that the campaign is configured to encourage or record.",
+        "Quality definition: the additional conditions that make the action commercially useful.",
+        "Secondary indicators: supporting measures such as landing-page visits, video views, calls or product-page engagement.",
+        "Exclusions: spam, duplicates, existing customers, irrelevant locations, test entries or enquiries outside the offer."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. Describe the customer, not just the demographic"
+    },
+    {
+      "type": "paragraph",
+      "text": "A target audience should explain the situation that makes someone a likely buyer. Age and location can help with targeting, but they do not tell a creative team what problem the customer is trying to solve or what information they need before acting."
+    },
+    {
+      "type": "paragraph",
+      "text": "For a B2B campaign, describe the industry, company type, role involved in the decision, operational problem, buying trigger and procurement requirements. For a local service, define the service area, property or customer type, urgency and common questions. For ecommerce, describe the product need, usage context, price expectations, delivery concerns and reasons someone might abandon a purchase."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Who is the best-fit customer, and who should not be targeted?",
+        "What problem or buying trigger makes the offer relevant now?",
+        "What questions or objections usually delay the decision?",
+        "Who influences or approves the purchase?",
+        "Which language, regional context or terminology will make the message clear?"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Use real customer conversations, sales notes, support questions and product feedback where available. If the team is making an assumption, label it as a hypothesis to test rather than presenting it as established customer research."
+    },
+    {
+      "type": "heading",
+      "text": "4. Make the offer specific and verifiable"
+    },
+    {
+      "type": "paragraph",
+      "text": "The offer is the reason a person should take the next step. It may be a product, service package, consultation, demo, quotation, introductory benefit or a useful piece of information. Explain exactly what is included, who is eligible, what it costs or how pricing is determined, and what happens after someone responds."
+    },
+    {
+      "type": "paragraph",
+      "text": "Create a small claims checklist before writing ads. Confirm prices, discounts, delivery windows, warranty terms, certifications, product specifications, service coverage, availability and comparative statements with the person responsible for those facts. If a claim cannot be verified, remove it or rewrite it more narrowly. Do not invent scarcity, guarantees, customer counts or testimonials to make the offer sound stronger."
+    },
+    {
+      "type": "heading",
+      "text": "5. Choose channels based on intent and buying behaviour"
+    },
+    {
+      "type": "paragraph",
+      "text": "The brief should explain why a channel is being considered. Search advertising can be useful when people are actively looking for a product or service. Social advertising may help introduce an offer, explain a problem or generate conversations with a defined audience. SEO, email, organic social and partnerships can play different roles depending on the buying cycle and available resources. A business does not need to use every channel in every campaign."
+    },
+    {
+      "type": "paragraph",
+      "text": "For each proposed channel, specify its role, audience, destination, creative requirements, budget allocation and measurement method. If the campaign uses both Google Ads and Meta Ads, explain whether they serve separate stages or audiences; do not assume that identical copy and landing pages will suit both."
+    },
+    {
+      "type": "paragraph",
+      "text": "The destination matters as much as the ad. Google's landing-page guidance recommends relevance between the ad, keywords and destination, and highlights useful information and ease of navigation. Review the destination before launch rather than treating it as a later development task."
+    },
+    {
+      "type": "link",
+      "text": "Google Ads: Optimise your ads and landing pages",
+      "href": "https://support.google.com/google-ads/answer/6238826"
+    },
+    {
+      "type": "paragraph",
+      "text": "For help planning the destination, see Kardengey's guide to"
+    },
+    {
+      "type": "link",
+      "text": "Google Ads landing pages in India",
+      "href": "/insights/google-ads-landing-page-checklist-india"
+    },
+    {
+      "type": "paragraph",
+      "text": "and the practical"
+    },
+    {
+      "type": "link",
+      "text": "website design brief for Indian businesses",
+      "href": "/insights/website-design-brief-india"
+    },
+    {
+      "type": "heading",
+      "text": "6. Set the budget, duration and limits"
+    },
+    {
+      "type": "paragraph",
+      "text": "State the total amount the business is prepared to invest and separate media spend from agency or management fees, creative production, landing-page work, software and applicable taxes. Mention whether the figure is a hard cap or a planning estimate, who controls the advertising account and payment method, and what approval is needed before the budget changes."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Total campaign period and intended start/end dates, including any approval or production lead time.",
+        "Media budget by channel, with currency and whether GST or other taxes are included.",
+        "Separate fees for strategy, management, creative, video, web development, tracking or third-party tools.",
+        "A daily or total spend ceiling and the person authorised to approve changes.",
+        "Operational limits such as stock, appointment slots, sales-team capacity or maximum service radius."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Do not choose a budget simply because another business quoted a daily figure. The appropriate test budget depends on the offer, market, conversion value, sales cycle, available evidence and the amount the business can afford to spend while learning. For context on separating spend and fees, read the"
+    },
+    {
+      "type": "link",
+      "text": "Google and Meta Ads cost guide for Indian small businesses",
+      "href": "/insights/small-business-google-meta-ads-budget-india"
+    },
+    {
+      "type": "heading",
+      "text": "7. Specify the creative message and required assets"
+    },
+    {
+      "type": "paragraph",
+      "text": "Give the creative team a message direction, not a script that removes all room for useful ideas. Explain the customer's problem, the key benefit, the evidence that supports the claim, the tone, the desired action and any language requirements. Provide approved product photos, logos, brand guidelines, demonstrations, pricing information and legal or compliance wording where relevant."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Core message: what should the right customer understand after seeing the ad?",
+        "Proof: which real product details, process explanations, demonstrations or approved customer feedback support the message?",
+        "Call to action: what should the customer do next—buy, call, book, request a quote or start a conversation?",
+        "Formats and placements: identify the assets needed for the selected channels and placements, then check current platform specifications during production.",
+        "Brand boundaries: note prohibited claims, words, visual treatments, competitor references and mandatory disclaimers."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "If the campaign targets several customer groups, do not force every message into one generic creative. Brief the distinct customer problem and offer for each meaningful audience, while keeping the underlying business promise consistent."
+    },
+    {
+      "type": "heading",
+      "text": "8. Map the landing page and follow-up before launch"
+    },
+    {
+      "type": "paragraph",
+      "text": "Decide where the person goes after responding to the ad. The destination might be a product page, a focused landing page, a form, a phone call, WhatsApp or a booking flow. Confirm that the page answers the questions raised by the ad, works on mobile, explains the offer, displays accurate contact information and makes the next action easy to complete."
+    },
+    {
+      "type": "paragraph",
+      "text": "Then define what happens to the enquiry. Name the person or team responsible, the method for assigning leads, the information to record, the process for handling missed calls and the route for escalating complex questions. If the business uses WhatsApp, calls or offline sales, agree how the source and outcome will be recorded. The"
+    },
+    {
+      "type": "link",
+      "text": "lead management and CRM process guide for Indian SMEs",
+      "href": "/insights/lead-management-crm-process-indian-smes"
+    },
+    {
+      "type": "paragraph",
+      "text": "can help turn that handoff into a repeatable process."
+    },
+    {
+      "type": "heading",
+      "text": "9. Agree on tracking and reporting before the first click"
+    },
+    {
+      "type": "paragraph",
+      "text": "List the events and business stages that must be measured. Depending on the campaign, this may include landing-page views, form submissions, click-to-call actions, completed calls, WhatsApp conversations, qualified leads, appointments, purchases, cancellations and collected revenue. Make clear which are platform events and which are confirmed by the business's own records."
+    },
+    {
+      "type": "paragraph",
+      "text": "Specify who will test the tracking, where the data will be reviewed and how duplicate or invalid enquiries will be handled. Use campaign naming and UTM conventions consistently where appropriate. A button click is not proof of a completed conversation; a submitted form is not automatically a sale. For deeper measurement planning, see the"
+    },
+    {
+      "type": "link",
+      "text": "Google Ads conversion tracking guide",
+      "href": "/insights/google-ads-lead-conversion-tracking-india"
+    },
+    {
+      "type": "paragraph",
+      "text": "and the guide to"
+    },
+    {
+      "type": "link",
+      "text": "reviewing a digital marketing report",
+      "href": "/insights/review-digital-marketing-report-india"
+    },
+    {
+      "type": "heading",
+      "text": "10. Make approvals and responsibilities explicit"
+    },
+    {
+      "type": "paragraph",
+      "text": "Campaign work slows down when nobody knows who can approve a price, claim, creative, budget or final launch. Name the business decision-maker, marketing contact, creative reviewer, website or tracking owner and person responsible for sales follow-up. If one person holds several roles, record that clearly."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Business owner: approves the objective, offer, budget and commercial limits.",
+        "Marketing lead or agency: prepares the strategy, channel plan, creative brief and reporting structure.",
+        "Product or operations reviewer: verifies specifications, availability, delivery, service coverage and operational promises.",
+        "Website or analytics owner: checks landing pages, forms, tracking, privacy notices and access.",
+        "Sales or customer support owner: confirms lead assignment, response process and outcome recording.",
+        "Final approver: gives written approval to the exact assets and destination before launch."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Set a realistic feedback deadline and a single place for consolidated comments. Identify what happens if the offer, inventory, price or campaign dates change after production begins. Changes that affect the customer promise should trigger a fresh review."
+    },
+    {
+      "type": "heading",
+      "text": "A reusable one-page campaign brief template"
+    },
+    {
+      "type": "paragraph",
+      "text": "Copy this structure into a document and complete it with the people responsible for the business, marketing, creative and sales work. Unknown information should remain marked as pending; do not fill gaps with guesses."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Campaign name and owner: [name / team / approval contact].",
+        "Business context: [product or service, market, buying journey and reason for campaign].",
+        "Primary objective: [one business outcome].",
+        "Conversion and quality definition: [measurable action plus qualification rules].",
+        "Target customer: [customer type, need, trigger, geography, language and exclusions].",
+        "Offer and proof: [what is included, price or quote process, verified claims and evidence].",
+        "Channels and role: [platform, audience, destination and reason for using it].",
+        "Budget and dates: [media spend, fees, taxes, duration and authorised cap].",
+        "Creative requirements: [message, formats, assets, CTA, brand and compliance rules].",
+        "Landing page and follow-up: [URL or destination, owner, lead routing and sales process].",
+        "Measurement: [events, CRM fields, reporting owner and review cadence].",
+        "Approvals and dependencies: [reviewers, due dates, access, stock, capacity and launch sign-off]."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Illustrative example: a local professional services campaign"
+    },
+    {
+      "type": "paragraph",
+      "text": "Illustrative example only—not a Kardengey client result or performance forecast. Imagine a consultancy that wants enquiries from businesses in two named service areas. Instead of briefing the team to 'run lead ads', the owner defines the target company size and decision-maker, lists the specific service being offered, explains the consultation process, and excludes job seekers and requests outside the service area. The brief sets a total test budget and dates, asks for a landing page with a clear service description and enquiry form, and defines a qualified enquiry as a business contact with a relevant requirement in the supported area. It also names the salesperson who will record contact status and next steps. The campaign team can now choose suitable channels and creative concepts against a shared definition of success."
+    },
+    {
+      "type": "heading",
+      "text": "Pre-launch review: questions to answer before approving the campaign"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Can everyone explain the business outcome in one sentence?",
+        "Does the target audience describe a real customer need and a serviceable geography?",
+        "Are the offer, price, availability and claims verified by the right person?",
+        "Does the selected campaign objective match the intended customer action?",
+        "Does the ad message match the landing page and its call to action?",
+        "Does the destination work on mobile and provide the information customers need?",
+        "Are media spend, fees, taxes, dates and budget authority written down?",
+        "Have tracking and lead handoff been tested from the customer's point of view?",
+        "Is there a named owner for every approval and operational dependency?",
+        "Has the final version been approved and saved before launch?"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "When to bring in a specialist"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ask for specialist help when the campaign needs a new landing page, complex conversion tracking, multiple customer segments, product-feed work, brand development, regional-language creative or coordination across several sales teams. A marketer can help translate the brief into a channel plan; a designer can develop the message into clear creative; a developer can build the destination and tracking; and the business remains the source of truth for its offer and operational promises."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kardengey works across performance marketing, SEO, website development and branding. If you need help turning a business goal into a practical campaign plan, explore"
+    },
+    {
+      "type": "link",
+      "text": "Kardengey's services",
+      "href": "/services"
+    },
+    {
+      "type": "paragraph",
+      "text": "or"
+    },
+    {
+      "type": "link",
+      "text": "send a project enquiry",
+      "href": "/contact"
+    },
+    {
+      "type": "paragraph",
+      "text": "with your objective, target customer, current website and the constraints the campaign needs to respect. A clear brief makes it easier for everyone to make better decisions before money is spent."
+    }
+  ]
+}
 ];
 
 export default articles;
