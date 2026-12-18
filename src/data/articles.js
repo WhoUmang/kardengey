@@ -9694,6 +9694,306 @@ const articles = [
       "text": "with your objective, target customer, current website and the constraints the campaign needs to respect. A clear brief makes it easier for everyone to make better decisions before money is spent."
     }
   ]
+},
+{
+  "category": "WEBSITE / CONVERSION",
+  "filter": "WEBSITE",
+  "title": "How to Design a Better Website Enquiry Form for Indian Businesses",
+  "slug": "website-enquiry-form-design-india",
+  "description": "Build a clearer website enquiry form for Indian customers with practical field choices, mobile-friendly inputs, accessible labels, helpful validation and better lead handoff.",
+  "date": "18 DEC 2026",
+  "publishedAt": "2026-12-18",
+  "read": "11 MIN READ",
+  "author": "Kardengey",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A website enquiry form is often the moment a visitor decides whether contacting a business feels easy, confusing or risky. A form can look polished and still create friction: it asks for details the team does not need, hides field names inside disappearing placeholders, rejects a valid phone number or gives no indication that a message arrived."
+    },
+    {
+      "type": "paragraph",
+      "text": "For Indian businesses, the right form depends on the service, customer and follow-up process. A local repair service, B2B manufacturer, consultant and online retailer should not all use the same questionnaire. The goal is not to collect the maximum amount of information. It is to collect enough context for the next step while making it straightforward for a real person to get in touch."
+    },
+    {
+      "type": "heading",
+      "text": "The short answer: ask only what the next step genuinely needs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Start with what happens after submission. If the team only needs to call someone back, a name and one reliable contact method may be enough. If the enquiry needs a quotation, ask for the product or service, location and a short description. If it is a complex B2B request, offer an optional way to share specifications after the initial details."
+    },
+    {
+      "type": "quote",
+      "text": "A good enquiry form is a conversation starter, not a customer interrogation."
+    },
+    {
+      "type": "heading",
+      "text": "1. Match the form to the actual sales process"
+    },
+    {
+      "type": "paragraph",
+      "text": "Talk to the person who receives enquiries before adding fields. Ask what they need to decide who should respond, what they can comfortably ask on the first call, and which details are repeatedly missing. Review real enquiries after removing personal information. Do not design around assumptions made only by the website team."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Local services: name, phone or email, service required, locality or PIN code, and a short description. Ask for an appointment preference only if the business can honour it.",
+        "B2B services: name, work email or phone, company, requirement category and short project summary. Make company size, procurement stage and budget optional unless essential to routing.",
+        "Manufacturing and wholesale: product category, approximate quantity or requirement, delivery location and optional specification upload. Explain accepted file types and size limits.",
+        "Consulting: name, contact method, topic and brief context. Avoid requesting confidential documents through an ordinary form.",
+        "Ecommerce support: order reference and issue category may be more useful than a generic sales form. Do not ask for details already available in an authenticated order flow."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Separate essential fields from optional details"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every required field creates work for the visitor. Keep mandatory fields to the minimum needed to respond or route the request. A field should not be required simply because it might be interesting to marketing later."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Usually essential: a name or identifying label, one contact method, and a request category or description.",
+        "Often useful but optional: company name, website, PIN code, preferred contact time, approximate project range or attachment.",
+        "Usually avoid at first contact: full postal address, date of birth, government identity numbers, payment information, passwords and lengthy questionnaires unrelated to the enquiry."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Do not require both phone and email if one is sufficient. If the team needs a phone number for a callback, say so beside the field. If email is optional, mark it optional instead of leaving visitors to guess."
+    },
+    {
+      "type": "heading",
+      "text": "3. Use visible labels and helpful instructions"
+    },
+    {
+      "type": "paragraph",
+      "text": "A placeholder is not a durable label. It disappears when someone starts typing and may not be announced as the field's name by assistive technology. Give every control a visible, programmatically associated label. Put format hints beside the relevant field, not in a paragraph visitors must remember."
+    },
+    {
+      "type": "paragraph",
+      "text": "For an Indian phone number, label the field 'Mobile number' and explain whether you accept a 10-digit number or an international prefix. Do not silently reject spaces or punctuation if they can be safely normalised. If a PIN code is needed for serviceability, explain why."
+    },
+    {
+      "type": "paragraph",
+      "text": "The W3C Forms Tutorial recommends labels for form controls and instructions for required fields and formats. See its guidance on"
+    },
+    {
+      "type": "link",
+      "text": "labelling form controls",
+      "href": "https://www.w3.org/WAI/tutorials/forms/labels/"
+    },
+    {
+      "type": "paragraph",
+      "text": "and"
+    },
+    {
+      "type": "link",
+      "text": "form instructions",
+      "href": "https://www.w3.org/WAI/tutorials/forms/instructions/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Google's web.dev guide also explains accessible form labels and interactions in its"
+    },
+    {
+      "type": "link",
+      "text": "forms accessibility guide",
+      "href": "https://web.dev/learn/forms/accessibility/"
+    },
+    {
+      "type": "heading",
+      "text": "4. Design for mobile keyboards and real-world conditions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Many visitors complete enquiries on a phone. Use appropriate input types so devices can present a suitable keyboard: email for email addresses, tel for telephone numbers and numeric input only where the value is genuinely numeric. Do not use a numeric-only field for product models or order references that may contain letters."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Use a single-column layout for most forms and keep a logical reading order.",
+        "Keep labels above fields and make controls comfortable to tap.",
+        "Avoid tiny dropdowns with dozens of choices; use a searchable selector only when it helps.",
+        "Preserve entered values if validation fails.",
+        "Test narrow mobile widths, autofill and the on-screen keyboard.",
+        "If a request times out, explain what happened and allow a safe retry without silently discarding answers."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "A multi-step form is not automatically better than a short single page. Split a form only when the questions naturally depend on an earlier answer or when grouping makes a genuinely complex process easier."
+    },
+    {
+      "type": "heading",
+      "text": "5. Make validation helpful, not hostile"
+    },
+    {
+      "type": "paragraph",
+      "text": "Validate on the server even if the browser also checks input. Browser validation improves convenience but is not a security boundary. Give specific guidance: 'Enter a valid email address' is more useful than 'Invalid input'. Place the message close to the field, identify the problem in text and preserve the visitor's other answers."
+    },
+    {
+      "type": "paragraph",
+      "text": "Avoid overly strict assumptions about names, phone formats, addresses and company names. People may use initials, multiple scripts, international numbers or punctuation. Accept reasonable variation, normalise safely and validate only what the business actually needs."
+    },
+    {
+      "type": "paragraph",
+      "text": "The W3C explains clear feedback in its guide to"
+    },
+    {
+      "type": "link",
+      "text": "form notifications and error messages",
+      "href": "https://www.w3.org/WAI/tutorials/forms/notifications/"
+    },
+    {
+      "type": "paragraph",
+      "text": "so visitors can identify and correct problems. Make feedback understandable to people using assistive technology as well."
+    },
+    {
+      "type": "heading",
+      "text": "6. Explain what happens after submission"
+    },
+    {
+      "type": "paragraph",
+      "text": "After a successful submission, show a clear on-page confirmation. Tell visitors what happens next and avoid promising a response time the team cannot consistently meet. If the form failed, say so; do not show a success message when the server rejected the request."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Use a specific button label such as 'Request a callback' or 'Send enquiry'.",
+        "Show confirmation only after the server confirms receipt.",
+        "Tell visitors which channel the team may use to respond.",
+        "Provide an alternative contact route for urgent requests only if it is monitored.",
+        "Create an internal notification or CRM record only after a valid submission."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "If the business uses WhatsApp for follow-up, distinguish a response to this enquiry from permission to send future promotions. Do not silently convert an enquiry into a marketing subscription. See our guide to"
+    },
+    {
+      "type": "link",
+      "text": "consent-first WhatsApp, SMS and email marketing in India",
+      "href": "/insights/consent-first-whatsapp-sms-email-marketing-india"
+    },
+    {
+      "type": "heading",
+      "text": "7. Collect information responsibly and reduce spam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Explain why contact details are collected and link to the privacy information. If you want to send newsletters or promotions, use a separate, optional choice that describes the channel and purpose. Do not preselect it or bundle it with a callback request."
+    },
+    {
+      "type": "paragraph",
+      "text": "Collect only what is needed, restrict access to enquiry records and define how long they are retained. Avoid inviting visitors to upload identity documents, bank details or other sensitive material unless a justified, appropriately protected process requires it. A free-text box should tell people not to share passwords or payment-card details."
+    },
+    {
+      "type": "paragraph",
+      "text": "Start spam controls with server-side validation, rate limits, sensible constraints and monitoring. Add a challenge mechanism only when abuse justifies the friction. Review false positives too: aggressive CAPTCHA or rigid phone validation can block genuine customers. Client-side checks alone do not protect a server endpoint."
+    },
+    {
+      "type": "heading",
+      "text": "8. Measure successful and qualified enquiries"
+    },
+    {
+      "type": "paragraph",
+      "text": "Track a successful server-confirmed submission as the primary form conversion. A click on the submit button is only an attempt; it may fail because a field is missing, the connection drops or the server rejects the request. Counting every click as a lead can overstate campaign results."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Form starts help diagnose where visitors begin, but are not business outcomes.",
+        "Validation errors by field can reveal confusing instructions.",
+        "Successful submissions should be counted only after server confirmation.",
+        "Qualified enquiries should be reconciled with sales or CRM records using an agreed definition.",
+        "Customers and booked appointments should be linked back to the original source only where records are reliable and the data use is appropriate."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep personal form values out of analytics event names, URLs and parameters. Test with a clearly marked enquiry and ensure it does not appear as a real customer lead. For reporting, read our guide to"
+    },
+    {
+      "type": "link",
+      "text": "reviewing a digital marketing report",
+      "href": "/insights/review-digital-marketing-report-india"
+    },
+    {
+      "type": "heading",
+      "text": "9. An illustrative starting form"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is an illustrative structure for a small Indian website or marketing service business. Adapt it to the actual sales process; it is not a universal template."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Name — required.",
+        "Mobile number or email — require at least one reliable contact method and explain its use.",
+        "What do you need help with? — required category such as website, SEO, advertising or branding.",
+        "Business website or social profile — optional.",
+        "City or PIN code — optional unless coverage depends on it.",
+        "Brief project description — optional, with a reminder not to share confidential information.",
+        "Privacy notice — visible link; any promotional subscription is separate, optional and unchecked by default."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "After the server confirms receipt, a confirmation might say: 'Thanks — your enquiry has been received. We will review the details and contact you using the information you provided.' Do not display this message before successful processing."
+    },
+    {
+      "type": "heading",
+      "text": "10. Pre-launch testing checklist"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Submit with required fields empty and check that clear, field-specific guidance appears.",
+        "Try an Indian mobile number with spaces or a country prefix and confirm supported formats work.",
+        "Use the keyboard only; check focus order, visible focus and submission.",
+        "Check labels and errors with an accessibility inspection or screen reader.",
+        "Test on a small phone with autofill and the on-screen keyboard.",
+        "Simulate a slow connection and server error; confirm the form does not falsely claim success.",
+        "Verify notifications, CRM records and analytics events with a test enquiry.",
+        "Check that personal information is not exposed in the URL, analytics payload or public confirmation.",
+        "Confirm the privacy notice and any optional marketing choice match the real data flow."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "When should you improve the form with professional help?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A straightforward contact form can be built into most business websites. More involved implementation may be justified when you need conditional questions, secure file uploads, CRM integration, lead routing by region or service, multilingual content or reliable conversion measurement. The implementation should be proportionate to the process and tested end to end."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kardengey works across website development, SEO, performance marketing and branding. Explore"
+    },
+    {
+      "type": "link",
+      "text": "our services",
+      "href": "/services"
+    },
+    {
+      "type": "paragraph",
+      "text": "or"
+    },
+    {
+      "type": "link",
+      "text": "send a project enquiry",
+      "href": "/contact"
+    },
+    {
+      "type": "paragraph",
+      "text": "if your website form creates avoidable friction or your team cannot trace enquiries from submission to follow-up."
+    }
+  ]
 }
 ];
 
