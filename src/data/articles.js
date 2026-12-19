@@ -9994,6 +9994,332 @@ const articles = [
       "text": "if your website form creates avoidable friction or your team cannot trace enquiries from submission to follow-up."
     }
   ]
+},
+{
+  "category": "WEBSITE / SEO",
+  "filter": "WEBSITE",
+  "title": "Website Migration SEO Checklist for Indian Businesses: Move Domains Without Losing Search Visibility",
+  "slug": "website-domain-migration-seo-checklist-india",
+  "description": "Planning a website or domain migration in India? Use this SEO checklist to map URLs, set redirects, preserve metadata, test the new site and monitor Google Search after launch.",
+  "date": "19 DEC 2026",
+  "publishedAt": "2026-12-19",
+  "read": "10 MIN READ",
+  "author": "Kardengey",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A website migration is more than moving files to a new host or changing a domain name. It can change the URLs Google has discovered, the pages customers have bookmarked, the links other websites point to and the signals that help search engines understand your content. If those connections are not carried across carefully, a technically successful launch can still create avoidable search and customer problems."
+    },
+    {
+      "type": "paragraph",
+      "text": "This guide is for Indian business owners, marketing teams and developers planning a domain change, CMS change, website rebuild, URL restructure or hosting move. It explains what to prepare before launch, what to test on launch day and what to monitor afterwards. The exact steps depend on the type and scale of migration."
+    },
+    {
+      "type": "heading",
+      "text": "First, identify what is actually changing"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not every website move has the same SEO risk. Write down which parts of the website are changing before choosing a migration plan."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Hosting move only: the domain and page URLs remain the same, but the server or hosting provider changes. Focus on availability, performance, HTTPS, redirects and server responses.",
+        "Domain move: the website changes from one domain to another. Every important old URL needs a relevant destination on the new domain, and Search Console property management becomes important.",
+        "CMS or platform migration: the underlying system changes, which may alter URL patterns, templates, metadata, structured data, image paths and internal links.",
+        "URL restructure or redesign: page paths, navigation or content may change even if the domain stays the same. This requires a URL-by-URL mapping and careful redirect testing.",
+        "Full rebuild: several of these changes happen together. Treat it as a coordinated migration rather than assuming the new design alone protects existing search visibility."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Google's official guide to site moves explains how to plan URL changes, redirects, verification and monitoring. Read the current"
+    },
+    {
+      "type": "link",
+      "text": "Google Search Central guide to site moves and migrations",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "type": "paragraph",
+      "text": "before finalising a domain or URL migration."
+    },
+    {
+      "type": "heading",
+      "text": "1. Record the old website before changing anything"
+    },
+    {
+      "type": "paragraph",
+      "text": "Create a baseline while the old website is still available. Export the URLs from the XML sitemap, crawl the website if possible, and review Google Search Console for pages that receive impressions, clicks or links. Also identify pages that generate enquiries, purchases, phone calls or other valuable actions. A page with little organic traffic may still be important because it supports customers or receives referrals."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Save a list of current indexable URLs, including important service pages, articles, product pages, categories and location pages.",
+        "Record each page's title, meta description, canonical URL, indexability and main heading.",
+        "Export recent Search Console page and query performance for a consistent comparison period.",
+        "Identify pages with backlinks, referrals, conversions or strong business value.",
+        "Save copies of key images, PDFs, downloadable resources and any files linked from external websites.",
+        "Record current redirects, robots.txt rules, sitemap URLs and analytics or tag-manager configuration."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Do not rely only on the sitemap. It may omit old URLs that still receive visits or links. Review analytics, Search Console, server logs if available, and the old site's navigation to build a more complete inventory."
+    },
+    {
+      "type": "heading",
+      "text": "2. Build a one-to-one URL mapping"
+    },
+    {
+      "type": "paragraph",
+      "text": "For every important old URL, decide what the most relevant new destination will be. This mapping is the migration's working document. Keep the old URL, new URL, page purpose, redirect decision and test result in one sheet so developers and marketers are working from the same plan."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Keep the same URL when the page still serves the same purpose and there is no strong reason to change it.",
+        "Map a renamed page to its closest equivalent when the content and user intent genuinely match.",
+        "If multiple pages are intentionally consolidated into one useful replacement, map each old page to that replacement and preserve the relevant information.",
+        "If a page has no replacement and should no longer exist, decide whether it should return a proper 404 or 410 rather than redirecting it to an unrelated page.",
+        "Avoid sending every old URL to the new homepage. An irrelevant redirect can confuse visitors and search engines and may be treated as a soft 404."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "A redirect map should be reviewed by someone who understands the old content and the new information architecture. Similar-looking URL slugs do not always mean the pages answer the same question."
+    },
+    {
+      "type": "heading",
+      "text": "3. Implement direct permanent redirects"
+    },
+    {
+      "type": "paragraph",
+      "text": "When a page has moved permanently, use a server-side permanent redirect such as HTTP 301 or 308 where the hosting platform supports it. Point the old URL directly to its final destination. Avoid chains such as old page → temporary page → new page, and remove redirect loops before launch."
+    },
+    {
+      "type": "paragraph",
+      "text": "Google recommends server-side permanent redirects where possible and advises keeping redirect chains short. Its current documentation is available in"
+    },
+    {
+      "type": "link",
+      "text": "Redirects and Google Search",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/301-redirects"
+    },
+    {
+      "type": "paragraph",
+      "text": "A redirect should preserve the most relevant destination, including the correct protocol, hostname, path and trailing-slash convention used by the new site."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Test old URLs with and without trailing slashes where both forms may have existed.",
+        "Check HTTP and HTTPS variants and www/non-www hostnames.",
+        "Test query strings if campaigns or external links depend on them.",
+        "Confirm that redirects resolve to a 200 page, not another redirect chain or a 404.",
+        "Keep redirects in place for the long term; Google advises retaining them for at least a year after a site move."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "4. Preserve the signals on the new pages"
+    },
+    {
+      "type": "paragraph",
+      "text": "A page can load correctly and still send confusing signals if its metadata or indexing rules point somewhere else. On the new website, check the following for every important page."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Canonical: use the preferred new URL in the rel=canonical element. Do not leave a canonical pointing to the old domain after a domain move.",
+        "Robots directives: remove temporary noindex rules used during development and make sure important pages are not blocked accidentally.",
+        "Title and description: retain the page's topic and search intent where appropriate; improve them deliberately rather than replacing all pages with generic metadata.",
+        "Headings and content: preserve useful information, product details, service descriptions and relevant copy. Do not remove content solely to make the new design look shorter.",
+        "Structured data: update URLs, organisation details, images and other properties where the markup references the old site. Validate the rendered markup.",
+        "Internal links: update navigation, breadcrumbs, article links, buttons, image links and downloadable files so they point directly to the new URLs."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "If the redesign includes a major content rewrite, record those changes separately from the technical migration. That makes it easier to understand whether a change in search performance is associated with URLs, content, templates or technical implementation."
+    },
+    {
+      "type": "heading",
+      "text": "5. Prepare the new sitemap and robots.txt"
+    },
+    {
+      "type": "paragraph",
+      "text": "The new XML sitemap should contain the canonical, indexable URLs you want search engines to discover. Remove old-domain URLs, redirecting URLs, blocked pages, duplicate parameter variants and pages that should not be indexed. Check that each sitemap URL returns a successful response and uses the correct canonical destination."
+    },
+    {
+      "type": "paragraph",
+      "text": "Review robots.txt on the new host. A staging rule that blocks the entire site can accidentally remain in production. At the same time, do not use robots.txt as a substitute for noindex or redirects: each mechanism has a different purpose. Test the file directly at the live domain and confirm that CSS, JavaScript and other resources needed for rendering are not unintentionally blocked."
+    },
+    {
+      "type": "heading",
+      "text": "6. Test the migration before launch"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use a staging environment that is protected from indexing and is as close to production as practical. Test templates and representative URLs, not just the homepage. A checklist for a small business website can include:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Open key pages on mobile and desktop and confirm that the main content is visible and usable.",
+        "Check that every important page returns the intended HTTP status.",
+        "Test a sample of old URLs against the redirect map and confirm the final destination is relevant.",
+        "Check canonical tags, titles, descriptions, headings and structured data on the new pages.",
+        "Test forms, phone links, WhatsApp links, checkout, booking flows and confirmation messages.",
+        "Confirm analytics, consent controls and conversion events work without collecting unnecessary personal information.",
+        "Check image paths, downloadable files, navigation, breadcrumbs and internal links.",
+        "Review page speed and core functionality under realistic mobile network conditions.",
+        "Remove staging passwords or temporary restrictions only when the production launch is authorised; keep staging itself out of search results."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "For a broader website review, use the related"
+    },
+    {
+      "type": "link",
+      "text": "website redesign SEO checklist for Indian businesses",
+      "href": "/insights/website-redesign-seo-checklist-india"
+    },
+    {
+      "type": "paragraph",
+      "text": "and the"
+    },
+    {
+      "type": "link",
+      "text": "website maintenance checklist",
+      "href": "/insights/website-maintenance-checklist-india-small-business"
+    },
+    {
+      "type": "paragraph",
+      "text": "as companion resources."
+    },
+    {
+      "type": "heading",
+      "text": "7. Launch in a controlled sequence"
+    },
+    {
+      "type": "paragraph",
+      "text": "For a small or medium-sized website, Google generally recommends moving all URLs at the same time rather than splitting a straightforward migration into many partial moves. Coordinate the DNS, hosting, redirects, canonical rules, sitemap, robots.txt and analytics changes so the old and new versions do not give conflicting signals."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Take a final backup of the old site and confirm the rollback plan.",
+        "Deploy the new site and activate the redirect rules.",
+        "Verify the primary domain, HTTPS certificate and important page responses.",
+        "Check that the new sitemap and robots.txt are publicly accessible.",
+        "Test the highest-value old URLs and new pages immediately after launch.",
+        "Update internal links and important external profiles or campaign destinations that you control.",
+        "If the domain itself changed, use Search Console's Change of Address process for the verified old and new properties where applicable."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Do not submit a Change of Address for an ordinary hosting move or a path change within the same domain. Google's documentation explains when that tool is relevant and which site variants need to be verified."
+    },
+    {
+      "type": "heading",
+      "text": "8. Monitor search and business outcomes after launch"
+    },
+    {
+      "type": "paragraph",
+      "text": "A migration is not finished when the deployment says successful. Check the old and new properties in Search Console, inspect important URLs, review sitemap processing and look for unexpected indexing or crawl errors. Google notes that search visibility can fluctuate temporarily while its systems recrawl and process a move; there is no guaranteed completion date."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check a sample of important new URLs with URL Inspection and confirm Google can access the page.",
+        "Review Page indexing and crawl reports for spikes in not-found, blocked or server-error URLs.",
+        "Compare clicks and impressions by page and query with the pre-migration baseline, allowing for normal demand changes.",
+        "Monitor organic landing-page sessions, enquiries, purchases and other business outcomes in analytics.",
+        "Review redirect logs or crawl results for chains, loops and old URLs that are still being requested.",
+        "Fix broken internal links and update high-value external links where you control the destination."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Avoid making several unrelated SEO changes during the same migration unless they are necessary. A stable launch gives you a clearer way to diagnose problems and decide what to improve next."
+    },
+    {
+      "type": "heading",
+      "text": "An illustrative URL mapping example"
+    },
+    {
+      "type": "paragraph",
+      "text": "The following is an illustrative example only. It is not a real Kardengey migration or a client result."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Old: https://example.in/services/web-design → New: https://example.in/website-development — use a permanent redirect if the new page genuinely replaces the old service page.",
+        "Old: https://example.in/blog/old-checklist → New: https://example.in/insights/website-redesign-seo-checklist-india — redirect only if the new article covers the same user need and retains the useful material.",
+        "Old: https://example.in/temporary-offer — if the offer has ended and there is no relevant replacement, return an appropriate 404 or 410 instead of sending visitors to the homepage."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Common migration mistakes to avoid"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Changing domain, URL structure, content and navigation without a documented mapping.",
+        "Launching with staging noindex or robots.txt restrictions still active.",
+        "Redirecting every old URL to the homepage.",
+        "Leaving canonical tags, image URLs or internal links on the old domain.",
+        "Replacing useful content with thin generic copy during a redesign.",
+        "Forgetting PDFs, product images, campaign landing pages or other URLs outside the main navigation.",
+        "Assuming a successful deployment means Google has processed the migration.",
+        "Removing redirects soon after launch even though customers and external sites may still use old links."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "When should you involve a developer or SEO specialist?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Get technical support when a migration includes hundreds of URLs, multiple languages, ecommerce products, complex query parameters, a CMS replacement, custom redirects or business-critical lead and checkout flows. A developer can implement and test the routing, while an SEO specialist can review the URL mapping, content preservation, canonical signals and Search Console monitoring. Both roles should work from the same migration plan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kardengey works across website development, SEO and performance marketing. Explore"
+    },
+    {
+      "type": "link",
+      "text": "our website development services",
+      "href": "/website-development"
+    },
+    {
+      "type": "paragraph",
+      "text": "and"
+    },
+    {
+      "type": "link",
+      "text": "SEO services for businesses in India",
+      "href": "/seo-services-india"
+    },
+    {
+      "type": "paragraph",
+      "text": "or"
+    },
+    {
+      "type": "link",
+      "text": "contact Kardengey",
+      "href": "/contact"
+    },
+    {
+      "type": "paragraph",
+      "text": "if you are planning a rebuild, domain move or URL restructure and want the technical and search considerations planned together."
+    }
+  ]
 }
 ];
 
